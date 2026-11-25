@@ -18,11 +18,7 @@ pre: " <b> 4.3. </b> "
 | **Vai trò** | Người tham dự trực tiếp |
 | **Bản ghi** | [First Cloud AI Journey: Weekly Meet Up 24/10](https://www.youtube.com/watch?v=dJiP5890kTg) |
 
-Khi điện thoại của diễn giả đổ chuông, một voice agent bắt đầu cuộc phỏng vấn sơ tuyển bằng tiếng Việt cho vị trí AWS Cloud Engineer. Nghe agent tiếp lời và đặt câu hỏi kỹ thuật, tôi chú ý đến khoảng dừng giữa lúc ứng viên trả lời xong và lúc agent lên tiếng. Từ cuộc gọi đó, năm phiên của meetup giúp tôi hình dung những yêu cầu khi đưa agent vào quy trình thực tế, từ độ trễ và quyền truy cập đến trạng thái phiên và cách theo dõi tác vụ chạy nền.
-
-![Kiệt Trần đứng cạnh slide mở đầu Hear, Think, Speak tại meetup.](/images/4-EventParticipated/4.3-Event3/meetup-opening.jpg)
-
-*Phiên mở đầu về hệ thống Voice AI tiếng Việt trên AWS.*
+First Cloud AI Journey Meetup có năm phiên về Voice AI tiếng Việt, chia sẻ tài nguyên AWS, đánh giá bảo mật, bộ nhớ agent và tác vụ chạy nền.
 
 ### Mục tiêu tham gia
 
@@ -43,6 +39,12 @@ Khi điện thoại của diễn giả đổ chuông, một voice agent bắt đ
 ### Nội dung nổi bật
 
 #### 1. Voice AI tiếng Việt trên AWS
+
+Khi điện thoại của diễn giả đổ chuông, một voice agent bắt đầu cuộc phỏng vấn sơ tuyển bằng tiếng Việt cho vị trí AWS Cloud Engineer. Khi agent đặt câu hỏi tiếp theo, tôi chú ý đến khoảng dừng giữa lúc ứng viên trả lời xong và lúc agent lên tiếng.
+
+![Kiệt Trần đứng cạnh slide mở đầu Hear, Think, Speak tại meetup.](/images/4-EventParticipated/4.3-Event3/meetup-opening.jpg)
+
+*Phiên mở đầu về hệ thống Voice AI tiếng Việt trên AWS.*
 
 Kiệt Trần so sánh ba cách xử lý hội thoại gồm cascade, speech-to-speech bán song công và speech-to-speech song công toàn phần. Kiến trúc cascade đi qua nhận dạng giọng nói (ASR/STT), mô hình ngôn ngữ (LLM) và tổng hợp giọng nói (TTS). Đầu ra văn bản trước TTS tạo một điểm để kiểm tra nội dung và chuẩn hóa cách đọc số tiếng Việt. Sơ đồ của Revve AI cho thấy cuộc gọi đi qua SIP server trên Amazon EC2 và media server dùng WebRTC tới voice agent worker trên Amazon EKS. [Phần trình bày về độ trễ](https://youtu.be/dJiP5890kTg?t=639)
 
@@ -112,6 +114,10 @@ Tôi muốn vẽ lại luồng cuộc gọi để xác định các điểm đo 
 ### Trải nghiệm tham dự
 
 Cuộc gọi sơ tuyển bằng tiếng Việt là khoảnh khắc tôi nhớ nhất khi nghĩ lại phần demo. Phần hỏi đáp Kiro Crew khiến tôi hứng thú vì nối các tác vụ như review code và đọc log với những câu hỏi cụ thể về context, bộ nhớ và quyền chạy công cụ. Buổi meetup cũng nhắc tôi chủ động hơn khi giao lưu với các anh chị kỹ sư và các bạn trong cộng đồng ở những buổi sau.
+
+![Ảnh selfie của tôi cùng những người tham dự trong khán phòng.](/images/4-EventParticipated/4.3-Event3/meetup-attendance.jpg)
+
+*Ảnh tôi chụp tại First Cloud AI Journey Meetup ngày 24/10/2026.*
 
 ### Tài liệu tham khảo
 

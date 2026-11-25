@@ -18,11 +18,7 @@ pre: " <b> 4.3. </b> "
 | **My role** | In-person attendee |
 | **Recording** | [First Cloud AI Journey: Weekly Meet Up 24/10](https://www.youtube.com/watch?v=dJiP5890kTg) |
 
-When the speaker’s phone rang, a voice agent began a screening interview in Vietnamese for an AWS Cloud Engineer position. As it followed up with technical questions, I noticed the pause between the candidate finishing an answer and the agent speaking. That call set up what I learned across the five sessions about bringing agents into real workflows, from managing latency and access to handling session state and monitoring background work.
-
-![Kiệt Trần beside the opening Hear, Think, Speak slide at the meetup.](/images/4-EventParticipated/4.3-Event3/meetup-opening.jpg)
-
-*The opening session on Vietnamese voice AI on AWS.*
+The First Cloud AI Journey Meetup covered five topics, from Vietnamese voice AI and AWS resource sharing to security reviews, agent memory, and background tasks.
 
 ### Event objectives
 
@@ -43,6 +39,12 @@ When the speaker’s phone rang, a voice agent began a screening interview in Vi
 ### Key highlights
 
 #### 1. Vietnamese voice AI on AWS
+
+When the speaker’s phone rang, a voice agent began a screening interview in Vietnamese for an AWS Cloud Engineer position. As it asked follow-up questions, I noticed the pause between the candidate finishing an answer and the agent speaking.
+
+![Kiệt Trần beside the opening Hear, Think, Speak slide at the meetup.](/images/4-EventParticipated/4.3-Event3/meetup-opening.jpg)
+
+*The opening session on Vietnamese voice AI on AWS.*
 
 Kiệt Trần compared three approaches to conversation: cascade, half-duplex speech-to-speech, and full-duplex speech-to-speech. The cascade uses speech recognition (ASR/STT), a large language model (LLM), and text-to-speech (TTS). The text output before TTS gives the team a place to check content and normalize how numbers are read in Vietnamese. Revve AI’s diagram showed a call passing through a SIP server on Amazon EC2 and a WebRTC media server before reaching a voice agent worker on Amazon EKS. [Latency discussion](https://youtu.be/dJiP5890kTg?t=639)
 
@@ -112,6 +114,10 @@ I want to sketch the call flow to identify where to measure latency and compare 
 ### Event experience
 
 The Vietnamese screening call was the moment I remembered most from the demos. I enjoyed the Kiro Crew Q&A because it connected tasks like reviewing code and reading logs with concrete questions about context, memory, and tool permissions. The meetup also reminded me to be more proactive about talking with engineers and other community members at future events.
+
+![My selfie with other attendees in the meetup room.](/images/4-EventParticipated/4.3-Event3/meetup-attendance.jpg)
+
+*My photo from the First Cloud AI Journey Meetup on October 24, 2026.*
 
 ### References
 
