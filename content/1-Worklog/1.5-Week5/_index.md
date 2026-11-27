@@ -1,7 +1,7 @@
 ---
 title: "Week 5 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
@@ -50,4 +50,3 @@ During the fifth week (October 12–16, 2026), I began preparing a workshop with
 - Start Backend 2 work in Week 6: examine the existing Dockerfile, Docker Compose configuration, and workflow; develop the deployment, pipeline, and rollback proposal.
 - Clarify the job/result contract and SQS flow with the AI owner; prepare an estimate with assumptions, pricing sources, and questions for the lead.
 - Follow [Issue #7](https://github.com/nhatnhm1405/fcaj-hackathon-system/issues/7), created on October 19, 2026, for the formal task scope and record review outcomes in Week 6.
-- Add personal details: **[TO BE COMPLETED: the official workshop title, my specific idea or contribution, and links to notes or diagrams if available.]**

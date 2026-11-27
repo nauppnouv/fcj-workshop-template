@@ -1,7 +1,7 @@
 ---
 title: "Worklog Tuần 5"
 date: 2024-01-01
-weight: 1
+weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
@@ -50,4 +50,3 @@ Trong tuần thứ năm (12–16/10/2026), tôi bắt đầu chuẩn bị worksh
 - Bắt đầu công việc Backend 2 trong Week 6: tìm hiểu hiện trạng Dockerfile, Docker Compose và workflow; hoàn thiện phương án deployment, pipeline và rollback.
 - Làm rõ hợp đồng job/result và luồng SQS với người phụ trách AI; chuẩn bị dự toán có giả định, nguồn giá và các điểm cần lead xác nhận.
 - Theo dõi [Issue #7](https://github.com/nhatnhm1405/fcaj-hackathon-system/issues/7), được tạo ngày 19/10/2026, để thực hiện đầu việc chính thức và cập nhật kết quả review trong Week 6.
-- Bổ sung thông tin cá nhân hóa: **[CẦN BỔ SUNG: tên workshop chính thức, ý tưởng đóng góp cụ thể của tôi và liên kết ghi chú/sơ đồ nếu có.]**
