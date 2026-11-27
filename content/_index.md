@@ -8,14 +8,10 @@ chapter: false
     
 # Internship Report
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
-
 ### Student Information:
 &emsp; **Full Name:** Tran Vuong Quan
 
-&emsp; **Phone Number:** 0963363246 
+&emsp; **Phone Number:** 0963363246
 
 &emsp; **Email:** tranvuongquan2707@gmail.com
 
@@ -23,15 +19,15 @@ chapter: false
 
 &emsp; **Major:** Software Engineering
 
-&emsp; **Class:** AWS092026
+&emsp; **Group:** NightFuryV
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 14/09/2026 to 18/12/2026
+&emsp; **Internship Duration:** From 09/14/2026 to 12/18/2026
 
-![Your profile picture](/images/avatar.png)
+![Tran Vuong Quan](/images/avatar.jpg)
 
 ### Report Content
 

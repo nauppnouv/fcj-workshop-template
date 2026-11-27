@@ -17,15 +17,15 @@ chapter: false
 
 &emsp; **Ngành:** Kỹ thuật phần mềm
 
-&emsp; **Lớp:** AWS092026
+&emsp; **Nhóm:** NightFuryV
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Viet Nam
 
 &emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Thời gian thực tập:** Từ ngày 14/09/2025 đến ngày 18/12/2026
+&emsp; **Thời gian thực tập:** Từ ngày 14/09/2026 đến ngày 18/12/2026
 
-![Ảnh đại diện của bạn](/images/avatar.png)
+![Trần Vương Quân](/images/avatar.jpg)
 
 
 
