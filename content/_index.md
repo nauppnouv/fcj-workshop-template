@@ -19,7 +19,7 @@ chapter: false
 
 &emsp; **Major:** Software Engineering
 
-&emsp; **Group:** NightFuryV
+&emsp; **Class:** FCAJ - FPT - Season 4
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
