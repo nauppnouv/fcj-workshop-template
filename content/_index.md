@@ -25,7 +25,7 @@ chapter: false
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 09/14/2026 to 12/18/2026
+&emsp; **Internship Duration:** From 09/14/2026 to 12/14/2026
 
 ![Tran Vuong Quan](/images/avatar.jpg)
 

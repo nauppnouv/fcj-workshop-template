@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship at **Amazon Web Services Viet Nam Company Limited** (**Workforce Bootcamp - First Cloud AI Journey**) from **09/14/2026** to **12/18/2026**, I worked with team **NightFuryV** and was responsible for **Backend 2** on the **FCAJ Hackathon System** project.
+During my internship at **Amazon Web Services Viet Nam Company Limited** (**Workforce Bootcamp - First Cloud AI Journey**) from **09/14/2026** to **12/14/2026**, I worked with team **NightFuryV** and was responsible for **Backend 2** on the **FCAJ Hackathon System** project.
 
 The early stage was genuinely challenging for both me and the team. Facing a wide range of AWS services—and combining that many cloud services in one system for the first time—made it hard at first just to understand what each service did and when to use it. The most demanding part of the journey was working through the overall architecture together as a team before setting up the environment.
 
