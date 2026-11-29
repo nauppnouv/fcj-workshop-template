@@ -13,11 +13,11 @@ pre: " <b> 2. </b> "
 
 | Full name | Student ID | Major | Role |
 | --- | --- | --- | --- |
-| Nguyễn Huỳnh Minh Nhật | SE200024 | Software Engineering | Tech Lead, Full Stack Developer |
-| Nguyễn Huỳnh Khánh Trang | SE200942 | Software Engineering | Frontend Developer |
-| Nguyễn Lê Hữu Khánh | SE200060 | Software Engineering | Backend Developer |
-| Trần Vương Quân | SE200931 | Software Engineering | Backend Developer |
-| Triệu Minh Quân | SE204710 | Artificial Intelligence | AI Developer |
+| Nguyen Huynh Minh Nhat | SE200024 | Software Engineering | Tech Lead, Full Stack Developer |
+| Nguyen Huynh Khanh Trang | SE200942 | Software Engineering | Frontend Developer |
+| Nguyen Le Huu Khanh | SE200060 | Software Engineering | Backend Developer |
+| Tran Vuong Quan | SE200931 | Software Engineering | Backend Developer |
+| Trieu Minh Quan | SE204710 | Artificial Intelligence | AI Developer |
 
 This proposal describes the target architecture, acceptance criteria and cost estimates for SEAL Hackathon Management System. Success criteria and expected outcomes are project targets; deployment and test evidence are documented in the Workshop.
 
