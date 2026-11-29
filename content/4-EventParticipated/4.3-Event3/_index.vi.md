@@ -31,7 +31,7 @@ First Cloud AI Journey Meetup có năm phiên về Voice AI tiếng Việt, chia
 | Phiên | Chủ đề | Diễn giả |
 | --- | --- | --- |
 | 1 | Hear, Think, Speak — Building a Vietnamese voice-AI contact center on AWS | [Kiệt Trần](https://www.linkedin.com/in/kenzytran/), AI Engineer tại Revve AI |
-| 2 | AWS Resource Access Manager | Long Huỳnh, DevSecOps tại STYL Solutions |
+| 2 | AWS Resource Access Manager | [Long Huỳnh](https://www.linkedin.com/in/huynhhoanglong1812003/), DevSecOps tại STYL Solutions |
 | 3 | Securing Your Web Apps With AWS Security Agent | [Nguyễn Tuấn Thịnh](https://www.linkedin.com/in/thinhnguyen1211/), DevSecOps/Cloud Engineer tại STYL Solutions |
 | 4 | Amazon Bedrock AgentCore — Runtime và Memory | [Lê Vũ Xuân An](https://www.linkedin.com/in/anlvx/), AWS Student Builder Group Leader tại HCMUTE |
 | 5 | Kiro Crew | [Kiều Nguyễn Đăng Khoa](https://www.linkedin.com/in/kieu-nguyen-dang-khoa-8801b211a/), Technical Lead tại ACB, và [Nghi Danh](https://www.linkedin.com/in/hieunghi/), AWS Community Builder |
