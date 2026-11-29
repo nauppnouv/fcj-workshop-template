@@ -1,5 +1,5 @@
 ---
-title: "SEAL Hackathon Management System on AWS"
+title: "SEAL Hackathon Management System"
 date: 2026-11-27
 menuTitle: "Proposal"
 weight: 2
@@ -19,9 +19,9 @@ pre: " <b> 2. </b> "
 | Trần Vương Quân | SE200931 | Software Engineering | Backend Developer |
 | Triệu Minh Quân | SE204710 | Artificial Intelligence | AI Developer |
 
-This proposal describes the target architecture, acceptance criteria and cost estimates for SEAL Hackathon Management System on AWS. Success criteria and expected outcomes are project targets; deployment and test evidence are documented in the Workshop.
+This proposal describes the target architecture, acceptance criteria and cost estimates for SEAL Hackathon Management System. Success criteria and expected outcomes are project targets; deployment and test evidence are documented in the Workshop.
 
-## SEAL Hackathon Management System on AWS
+## SEAL Hackathon Management System
 ### A Multi-AZ Web Platform with an AI Judge Assistant for the FCAJ Hackathon
 
 #### 1. Executive Summary

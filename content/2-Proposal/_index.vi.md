@@ -1,5 +1,5 @@
 ---
-title: "SEAL Hackathon Management System on AWS"
+title: "SEAL Hackathon Management System"
 date: 2026-11-27
 menuTitle: "Proposal"
 weight: 2
@@ -19,9 +19,9 @@ pre: " <b> 2. </b> "
 | Trần Vương Quân | SE200931 | Kỹ thuật Phần mềm | Backend Developer |
 | Triệu Minh Quân | SE204710 | Trí tuệ nhân tạo | AI Developer |
 
-Bản đề xuất mô tả kiến trúc mục tiêu, tiêu chí nghiệm thu và dự toán cho SEAL Hackathon Management System on AWS. Các tiêu chí và kết quả kỳ vọng là mục tiêu của dự án; minh chứng triển khai và kiểm thử được trình bày trong Workshop.
+Bản đề xuất mô tả kiến trúc mục tiêu, tiêu chí nghiệm thu và dự toán cho SEAL Hackathon Management System. Các tiêu chí và kết quả kỳ vọng là mục tiêu của dự án; minh chứng triển khai và kiểm thử được trình bày trong Workshop.
 
-## SEAL Hackathon Management System on AWS
+## SEAL Hackathon Management System
 ### Nền tảng web Multi-AZ tích hợp trợ lý AI chấm thi cho FCAJ Hackathon
 
 #### 1. Tóm tắt điều hành
