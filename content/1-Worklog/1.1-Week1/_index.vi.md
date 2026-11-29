@@ -36,11 +36,11 @@ Nội dung học được ghi lại theo từng ngày từ Thứ 2 đến Thứ 
 
 ### Bài học rút ra sau khi học
 
-- Qua nội dung về cloud và hạ tầng AWS, tôi rút ra rằng việc chọn dịch vụ và Region cần dựa trên nhu cầu workload, độ trễ, yêu cầu dữ liệu, tính sẵn sàng và chi phí. Điều này giúp tôi có cơ sở đánh giá các lựa chọn kiến trúc cho project sau này.
-- Tôi phân biệt được vai trò của Console, CLI và SDK. CLI và SDK hỗ trợ tự động hóa, nhưng quyền truy cập và thông tin xác thực vẫn cần được quản lý cẩn thận.
-- Tôi hiểu MFA, nguyên tắc quyền tối thiểu của IAM và việc dùng thông tin xác thực phù hợp là các biện pháp bổ trợ nhau. Tôi rút ra rằng bảo mật danh tính cần được xem xét ngay từ khi chuẩn bị môi trường AWS.
-- Bài học về AWS Budgets giúp tôi phân biệt công cụ theo dõi/cảnh báo với giới hạn chi tiêu. Tôi cũng hiểu việc xóa budget mẫu không đồng nghĩa với việc đã dọn dẹp các tài nguyên AWS khác.
-- Với AWS Support, tôi rút ra rằng mô tả triệu chứng, phạm vi ảnh hưởng và bối cảnh liên quan giúp yêu cầu hỗ trợ rõ ràng hơn. Tôi đã phân biệt được thời gian phản hồi ban đầu với thời gian giải quyết sự cố.
+- Việc chọn dịch vụ và Region cần dựa trên độ trễ, yêu cầu dữ liệu, mức độ sẵn sàng và chi phí thay vì chọn theo thói quen, tạo cơ sở để đánh giá phương án kiến trúc cho dự án sau này.
+- Console phù hợp khi mới làm quen và kiểm tra nhanh, trong khi CLI và SDK phục vụ tự động hóa lặp lại và đòi hỏi kiểm soát chặt thông tin xác thực.
+- MFA, nguyên tắc quyền tối thiểu trên IAM và thông tin xác thực ngắn hạn bổ trợ trực tiếp cho nhau, nên khâu bảo mật danh tính cần làm ngay từ bước chuẩn bị tài khoản.
+- AWS Budgets chỉ theo dõi và gửi cảnh báo khi chạm ngưỡng chứ không tự ngắt tài nguyên, đồng thời việc xóa một budget mẫu không làm mất các dịch vụ đang chạy.
+- Khi mở yêu cầu AWS Support, mô tả rõ triệu chứng, phạm vi ảnh hưởng và bối cảnh giúp xử lý nhanh hơn; thời gian phản hồi ban đầu cũng khác với thời gian khắc phục dứt điểm sự cố.
 
 ### Bước tiếp theo
 

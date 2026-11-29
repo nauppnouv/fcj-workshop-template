@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3.3. </b> "
 ---
 
-# Người xem sản phẩm và người đặt hàng vào giờ cao điểm như săn sale có nên dùng chung một nhóm backend?
+## Người xem sản phẩm và người đặt hàng vào giờ cao điểm như săn sale có nên dùng chung một nhóm backend?
 
 - **Ngày đăng:** 19/11/2026.
 - **Tác giả:** Nhật Nguyễn (thành viên cùng nhóm NightFuryV).
@@ -51,5 +51,3 @@ Nguồn tham khảo:
 - [Condition types for listener rules: Path conditions](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/rule-condition-types.html#path-conditions)
 - [CloudWatch metrics for your Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-cloudwatch-metrics.html)
 - [Use Elastic Load Balancing with EC2 Auto Scaling](https://docs.aws.amazon.com/autoscaling/ec2/userguide/autoscaling-load-balancer.html)
-
-#AWS #LoadBalancing #ApplicationLoadBalancer #EC2 #AutoScaling #CloudWatch #AWSStudyGroupVN

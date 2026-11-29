@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3.1. </b> "
 ---
 
-# Một message SQS, vì sao có thể gửi email nhiều lần?
+## Một message SQS, vì sao có thể gửi email nhiều lần?
 
 - **Ngày đăng:** 22/10/2026.
 - **Bài đăng gốc:** [Xem bài viết trên Facebook](https://www.facebook.com/share/p/1CJMAYWQBf/).
@@ -31,7 +31,7 @@ Visibility timeout vì vậy cần phù hợp với thời gian xử lý. Đặt
 
 Với tác vụ có thời gian xử lý thay đổi, worker có thể định kỳ gọi ChangeMessageVisibility để gia hạn trong lúc vẫn đang làm việc.
 
-Tuy nhiên, tăng timeout chưa giải quyết toàn bộ vấn đề. SQS Standard sử dụng cơ chế giao message ít nhất một lần — at-least-once delivery. Message vẫn có thể được giao lại, nên consumer cần thiết kế để xử lý việc này.
+Tuy nhiên, tăng timeout chưa giải quyết toàn bộ vấn đề. SQS Standard sử dụng cơ chế giao message ít nhất một lần (at-least-once delivery). Message vẫn có thể được giao lại, nên consumer cần thiết kế để xử lý việc này.
 
 Một số điểm nên có:
 
@@ -44,10 +44,8 @@ Riêng với email, chỉ kiểm tra “đã gửi chưa” rồi gửi vẫn c�
 
 Điều cần nhớ: **visibility timeout giúp hạn chế xử lý đồng thời; thiết kế consumer mới quyết định tác vụ lặp ảnh hưởng thế nào đến người dùng.**
 
-Nguồn tham khảo: [Amazon SQS — Visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html)
+Nguồn tham khảo: [Amazon SQS: Visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html)
 
 ![Sơ đồ dòng thời gian nhận, xử lý và xóa message trong khoảng visibility timeout của Amazon SQS.](/images/blogs/sqs-visibility-timeout.png)
 
 Nguồn ảnh: [AWS Documentation](https://docs.aws.amazon.com/images/AWSSimpleQueueService/latest/SQSDeveloperGuide/images/sqs-visibility-timeout-diagram.png).
-
-#AWS #AWSStudyGroup #FCAJ #AmazonSQS #MessageQueue

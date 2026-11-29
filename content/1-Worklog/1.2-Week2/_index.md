@@ -38,12 +38,12 @@ During the second week (September 21–25, 2026), I studied AWS networking and w
 
 ### Lessons learned
 
-- I learned to trace the full traffic path when analyzing connectivity: address and subnet, route table, network interface, security group, NACL, and destination service. A suitable route alone does not prove that a connection will succeed.
-- I distinguished stateful Security Groups from stateless Network ACLs. When using a NACL, I need to consider rules for both outbound and return traffic, as well as rule evaluation order.
-- I learned that public/private describes a subnet's routing, while an EC2 instance's public IP is a separate factor. I also concluded that CIDRs should be planned early to reduce conflicts when connecting networks; AWS allows secondary CIDRs to be associated under supported conditions.
-- EICE helped me understand one way to manage a private EC2 instance through its private IP without assigning a public IP to the target. IAM permissions, security groups, and routing still need to be configured appropriately.
-- I distinguished the query direction of Route 53 inbound and outbound endpoints. A successful query confirms only the path tested; each direction and application reachability need separate checks when the scope requires them.
-- I learned that cleanup is part of the lab process. Before deleting resources, I need to identify which are managed by the stack and which were created separately, then handle them according to their dependencies.
+- Troubleshooting connectivity requires tracing the entire path across subnet CIDR, route table, gateway, Security Group, NACL, and the target service, since a valid route alone can still be blocked by firewall rules.
+- Because Security Groups are stateful while Network ACLs are stateless, NACL configurations must explicitly allow both outbound and return traffic and account for rule evaluation order.
+- A subnet is public or private based on its route table rather than whether an EC2 instance has a public IP. Planning non-overlapping CIDRs early reduces future networking conflicts, though AWS supports secondary CIDRs when needed.
+- EC2 Instance Connect Endpoint (EICE) enables private-IP administration without assigning a public IP to the instance, provided IAM permissions, security groups, and routes are aligned.
+- Route 53 inbound and outbound endpoints serve opposite query directions, so each DNS path and actual application reachability should be verified separately.
+- Resource cleanup belongs to the lab lifecycle: identifying which resources are owned by a CloudFormation stack versus created manually avoids dependency errors and leftover charges.
 
 ### Next step
 

@@ -38,7 +38,7 @@ nslookup -type=NS <DOMAIN> 8.8.8.8
 |---|---|---|
 | Apex domain → CloudFront | A, AAAA (alias) | [5.6](../5.6-edge-security/), edge stack |
 | `origin.` → ALB | A (alias) | [5.5](../5.5-compute-origin/), runtime stack |
-| `_…` ACM certificate validation (two certificates: us-east-1 and ap-southeast-1) | CNAME | Step 2 below and the edge stack |
+| `_…` ACM certificate validation (two certificates: us-east-1 and ap-southeast-1) | CNAME | Step 3 below and the edge stack |
 | Three DKIM records, `_dmarc`, `mail.` (MX and SPF for MAIL FROM) | CNAME, TXT, MX | [5.8](../5.8-email-ses/), SES stack |
 
 #### Step 2. Deploy the data stack
@@ -101,7 +101,7 @@ aws cloudformation describe-stacks --region ap-southeast-1 --stack-name fcaj-v3-
 
 ![Resource map of the fcaj-v3 VPC](/images/5-Workshop/5.4-Network-Data/vpc-resource-map.png)
 
-*Resource map of the `fcaj-v3` VPC (10.20.0.0/16) after step 2: six subnets split across two AZs, one route table per tier.*
+*Resource map of the `fcaj-v3` VPC (10.20.0.0/16) after step 3: six subnets split across two AZs, one route table per tier.*
 
 - `v3-public`: default route to the Internet Gateway, used by the ALB and the NAT gateway.
 - `v3-app`: three routes, namely local, `0.0.0.0/0` through the NAT gateway, and the S3 prefix list through the Gateway Endpoint (`vpce-…`), so S3 traffic never crosses the NAT.

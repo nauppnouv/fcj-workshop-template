@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This page summarizes my 12-week internship worklog in the **First Cloud AI Journey** program (from `09/14/2026` to `12/14/2026`) with team **NightFuryV**. During the first four weeks, I built core AWS foundations through lectures and hands-on labs; from Week 5 through Week 11, I followed a role-focused learning path and owned **Backend 2** for the **FCAJ Hackathon System** project while publishing technical articles and packaging final team deliverables.
+This page summarizes my 12-week internship worklog in the **First Cloud AI Journey** program (from `09/14/2026` to `12/14/2026`) with team **NightFuryV**. During the first four weeks, I built core AWS foundations through lectures and hands-on labs; from Week 5 through Week 11, I followed a role-focused learning path and owned **Backend 2** for the **FCAJ Hackathon System** (**SEAL Hackathon Management System**) project while publishing technical articles and packaging final team deliverables.
 
 **Week 1 (09/14/2026 – 09/18/2026):** [Cloud computing foundations, AWS global infrastructure, IAM/MFA, AWS Budgets, and the Well-Architected Framework](1.1-week1/)
 
@@ -28,6 +28,6 @@ This page summarizes my 12-week internship worklog in the **First Cloud AI Journ
 
 **Week 10 (11/16/2026 – 11/20/2026):** [AI worker SQS/S3 integration review, consolidating PoC worklogs, publishing Event 3, and reviewing ALB routing and cost estimates](1.10-week10/)
 
-**Week 11 (11/23/2026 – 11/27/2026):** [Completing the FCAJ Hackathon System project, handing over Backend 2 Proposal/Workshop docs, publishing Blogs 2–3, and completing final evaluations](1.11-week11/)
+**Week 11 (11/23/2026 – 11/27/2026):** [Completing the FCAJ Hackathon System (SEAL) project, handing over Backend 2 inputs into the team's v3 Proposal/Workshop, adding Blogs 2–3 to the report, and completing final evaluations](1.11-week11/)
 
-**Week 12 (11/30/2026 – 12/04/2026):** [To be updated later](1.12-week12/)
+**Week 12 (11/30/2026 – 12/04/2026):** [Planned demo environment maintenance during evaluation, cost monitoring, and final AWS resource cleanup](1.12-week12/)

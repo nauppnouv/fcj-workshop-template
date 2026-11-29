@@ -23,7 +23,7 @@ Trong tuần thứ năm (12–16/10/2026), tôi bắt đầu chuẩn bị worksh
 | --- | --- | --- | --- | --- |
 | 2 | Tham gia brainstorming với team về bài toán, đối tượng sử dụng và mục tiêu workshop. Trao đổi về một luồng demo tối thiểu có thể hướng dẫn người khác thực hiện lại; tìm hiểu Shared Responsibility Model để liên hệ trách nhiệm của nhóm khi dùng dịch vụ cloud. | 12/10/2026 | 12/10/2026 | [Shared Responsibility Model](https://www.youtube.com/watch?v=tsobAlSg19g); [AWS Well-Architected](https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html) |
 | 3 | Thảo luận phạm vi PoC, phần có thể tận dụng từ hệ thống hiện có và các ý tưởng cần để sau. Tìm hiểu IAM, policy và role; phân biệt quyền truy cập tài nguyên AWS với vai trò của người dùng trong ứng dụng để chuẩn bị các câu hỏi về bảo mật. | 13/10/2026 | 13/10/2026 | [IAM](https://www.youtube.com/watch?v=N_vlJGAqZxo), [Create IAM Policy](https://www.youtube.com/watch?v=XXjEpIRWJBk), [Create IAM Role](https://www.youtube.com/watch?v=pJWANviu8QM); [IAM best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
-| 4 | Phác thảo phương án deployment và đường đi dữ liệu giữa backend với thành phần AI ở mức ban đầu. Ôn kiến thức EC2/S3 và cách workload sử dụng IAM role; xác định các phụ thuộc cần trao đổi thêm với lead, backend và người phụ trách AI. | 14/10/2026 | 14/10/2026 | [Create IAM role — Lab48](https://www.youtube.com/watch?v=j8Gj2DJtZUE), [Using IAM role](https://www.youtube.com/watch?v=Z0liKVSjt_Q); [IAM best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html); [repo dự án](https://github.com/nhatnhm1405/fcaj-hackathon-system) |
+| 4 | Phác thảo phương án deployment và đường đi dữ liệu giữa backend với thành phần AI ở mức ban đầu. Ôn kiến thức EC2/S3 và cách workload sử dụng IAM role; xác định các phụ thuộc cần trao đổi thêm với lead, backend và người phụ trách AI. | 14/10/2026 | 14/10/2026 | [Create IAM role - Lab48](https://www.youtube.com/watch?v=j8Gj2DJtZUE), [Using IAM role](https://www.youtube.com/watch?v=Z0liKVSjt_Q); [IAM best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html); [repo dự án](https://github.com/nhatnhm1405/fcaj-hackathon-system) |
 | 5 | Thảo luận cách chia nhóm việc và nhận hướng phụ trách Backend 2, tập trung vào phương án deployment, messaging và đầu vào chi phí. Ôn cost optimization; xác định những thông tin cần làm rõ như Region, lịch chạy và tải trước khi lập dự toán. | 15/10/2026 | 15/10/2026 | [AWS Cost Optimization and Working with AWS Support](https://www.youtube.com/watch?v=IY61YlmXQe8); [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) |
 | 6 | Tổng hợp kế hoạch workshop, các nhóm việc và thứ tự phụ thuộc; chuẩn bị nội dung cần tiếp tục làm trong Week 6. Rà lại phần phụ trách cá nhân, đầu ra cần có và đề cương tài liệu để liên kết việc học với công việc của team. | 16/10/2026 | 16/10/2026 | [Repo dự án](https://github.com/nhatnhm1405/fcaj-hackathon-system); [AWS Well-Architected](https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html) |
 
@@ -38,12 +38,12 @@ Trong tuần thứ năm (12–16/10/2026), tôi bắt đầu chuẩn bị worksh
 
 ### Bài học rút ra sau khi học
 
-- Tôi nhận ra cần thống nhất bài toán và phạm vi demo trước khi lựa chọn nhiều dịch vụ AWS. Một phương án cần phục vụ mục tiêu workshop và phù hợp với thời gian của team.
-- Tôi hiểu sơ đồ kiến trúc cần giúp cả nhóm giải thích được đường đi dữ liệu, trách nhiệm của từng thành phần và những điểm còn cần xác nhận.
-- Tôi phân biệt quyền truy cập tài nguyên AWS với vai trò người dùng trong ứng dụng. Khi xây dựng phương án, tôi cần xác định thành phần nào thực hiện hành động nào và cần quyền gì.
-- Tôi hiểu vai trò của IAM role đối với workload và nguyên tắc cấp quyền tối thiểu. Việc học policy/role giúp tôi đặt câu hỏi cụ thể hơn khi chuẩn bị phương án truy cập tài nguyên.
-- Tôi rút ra dự toán chỉ có ý nghĩa khi đi kèm giả định về tài nguyên, Region, tải và lịch chạy. Credit cũng cần được xác nhận trước khi tính vào chi phí.
-- Tôi hiểu việc chia task cần có đầu ra, phụ thuộc và tiêu chí hoàn thành để các phần có thể tích hợp. Tôi ưu tiên học những nội dung phục vụ trực tiếp phần việc của mình.
+- Chốt rõ bài toán và phạm vi demo trước khi chọn dịch vụ AWS giúp kiến trúc bám đúng mục tiêu workshop và vừa sức thời gian của nhóm.
+- Sơ đồ kiến trúc giai đoạn đầu phát huy tác dụng nhất khi thể hiện rõ luồng dữ liệu, trách nhiệm từng thành phần và những điểm còn chờ thống nhất.
+- Quyền truy cập tài nguyên AWS và vai trò người dùng trong ứng dụng là hai lớp tách biệt; thiết kế bảo mật cần bắt đầu từ việc xác định thành phần nào gọi dịch vụ nào và cần quyền tối thiểu ra sao.
+- Gán IAM role theo nguyên tắc quyền tối thiểu cho workload giúp tránh lưu khóa truy cập tĩnh, đồng thời giúp tôi đặt câu hỏi cụ thể hơn cho phần tích hợp backend và AI.
+- Bảng dự toán chỉ có giá trị tham chiếu khi nêu rõ giả định về Region, cấu hình, tải, lịch bật máy và mức credit được xác nhận.
+- Chia đầu việc kèm đầu ra, phụ thuộc và tiêu chí hoàn thành rõ ràng giúp các thành viên dễ ghép hệ thống và giúp tôi tập trung học đúng phần liên quan trực tiếp đến vai trò Backend 2.
 
 ### Bước tiếp theo
 

@@ -6,4 +6,4 @@ chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-Nội dung nhật ký công việc Tuần 12 (30/11–04/12/2026) sẽ được cập nhật sau.
+Tính đến hạn nộp báo cáo cuối kỳ (30/11/2026), Tuần 12 (30/11–04/12/2026) chưa diễn ra. Trong tuần này, kế hoạch của tôi cùng nhóm NightFuryV là duy trì môi trường demo hệ thống SEAL Hackathon Management System phục vụ chấm bài, theo dõi cảnh báo chi phí trên AWS Budgets và thực hiện checklist dọn dẹp toàn bộ tài nguyên AWS sau khi hoàn tất đánh giá.

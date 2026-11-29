@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3.2. </b> "
 ---
 
-# Why can AWS Lambda still throttle requests when concurrency is below the quota?
+## Why can AWS Lambda still throttle requests when concurrency is below the quota?
 
 - **Published:** October 30, 2026.
 - **Original post:** [View the Facebook post](https://www.facebook.com/share/p/1FuMTc6Dtk/).
@@ -67,7 +67,5 @@ Key takeaway: **when evaluating Lambda capacity, examine concurrency, requests p
 
 References:
 
-- [AWS Lambda — Understanding concurrency](https://docs.aws.amazon.com/lambda/latest/dg/lambda-concurrency.html)
-- [AWS Lambda — CloudWatch metrics](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-metrics-types.html)
-
-#AWS #AWSStudyGroup #FCAJ #AWSLambda #Serverless #CloudWatch
+- [AWS Lambda: Understanding concurrency](https://docs.aws.amazon.com/lambda/latest/dg/lambda-concurrency.html)
+- [AWS Lambda: CloudWatch metrics](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-metrics-types.html)

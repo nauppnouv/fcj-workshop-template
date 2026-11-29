@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3.1. </b> "
 ---
 
-# One SQS message: why can it send an email more than once?
+## One SQS message: why can it send an email more than once?
 
 - **Published:** October 22, 2026.
 - **Original post:** [View the Facebook post](https://www.facebook.com/share/p/1CJMAYWQBf/).
@@ -44,10 +44,8 @@ For email delivery in particular, simply checking whether an email has been sent
 
 The key takeaway: **visibility timeout helps limit concurrent processing; consumer design determines how repeated tasks affect users.**
 
-Reference: [Amazon SQS — Visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html)
+Reference: [Amazon SQS: Visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html)
 
 ![Timeline showing message receipt, processing, and deletion during the Amazon SQS visibility timeout.](/images/blogs/sqs-visibility-timeout.png)
 
 Image source: [AWS Documentation](https://docs.aws.amazon.com/images/AWSSimpleQueueService/latest/SQSDeveloperGuide/images/sqs-visibility-timeout-diagram.png).
-
-#AWS #AWSStudyGroup #FCAJ #AmazonSQS #MessageQueue

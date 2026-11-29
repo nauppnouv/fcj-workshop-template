@@ -21,8 +21,8 @@ Trong quá trình thực tập, tôi đã tham gia ba sự kiện công nghệ, 
 
 ---
 
-### [Event 2: AWS Cloud and AI Day Hanoi 2026 — HCMC Watch Party](4.2-event2/)
-&emsp;**Tên sự kiện:** AWS Cloud and AI Day Hanoi 2026 — HCMC Watch Party
+### [Event 2: AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](4.2-event2/)
+&emsp;**Tên sự kiện:** AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party
 
 &emsp;**Thời gian:** 09:00, ngày 29/09/2026
 

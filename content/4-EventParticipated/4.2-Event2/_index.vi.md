@@ -1,5 +1,5 @@
 ---
-title: "AWS Cloud and AI Day Hanoi 2026 — HCMC Watch Party"
+title: "AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party"
 date: 2026-09-29
 weight: 2
 chapter: false
@@ -20,7 +20,7 @@ pre: " <b> 4.2. </b> "
 
 Ngày 29/09/2026, tôi tham gia watch party AWS Cloud and AI Day Hanoi tại TP.HCM và theo dõi keynote được phát từ Hà Nội. Các chia sẻ tập trung vào cách doanh nghiệp ứng dụng Cloud và AI, những nền tảng kỹ thuật hỗ trợ dịch vụ vận hành, và yêu cầu kiểm chứng phần mềm khi AI tham gia sâu hơn vào quá trình phát triển. Những chủ đề này giúp tôi kết nối công nghệ được giới thiệu với các vấn đề thực tế như bảo mật, độ tin cậy và trách nhiệm của đội ngũ xây dựng sản phẩm.
 
-Chương trình chính tại Hà Nội giới thiệu hơn 30 phiên về AI tác nhân, dữ liệu và phân tích, hiện đại hóa ứng dụng cùng các giải pháp theo ngành, bên cạnh expo và workshop. Trang watch party mô tả nội dung phát gồm keynote và các phiên của track Builders x AI. Bài thu hoạch dưới đây tập trung phân tích keynote dựa trên bản chép lời tôi cung cấp.
+Chương trình chính tại Hà Nội giới thiệu hơn 30 phiên về AI tác nhân, dữ liệu và phân tích, hiện đại hóa ứng dụng cùng các giải pháp theo ngành, bên cạnh expo và workshop. Trang watch party mô tả nội dung phát gồm keynote và các phiên của track Builders x AI. Bài thu hoạch dưới đây tập trung vào phiên keynote mở đầu được phát trực tiếp tại điểm cầu TP.HCM.
 
 ### Mục tiêu tham gia
 
@@ -40,9 +40,9 @@ Chương trình chính tại Hà Nội giới thiệu hơn 30 phiên về AI tá
 | 5 | Dr. Werner Vogels | Chief Technology Officer, Amazon.com | Invisible engineering, nền tảng Cloud và các quyết định thiết kế hệ thống. |
 | 6 | Mai Le | Director of Product Management, Katalon | Kiểm chứng chất lượng phần mềm khi AI tăng tốc độ phát triển. |
 
-AWS công bố sáu người trên trong danh sách diễn giả keynote. Phần phát biểu khai mạc của Thứ trưởng Hoàng Minh bị thiếu trong bản chép lời, nên phần tóm tắt được bổ sung từ [Cổng thông tin Bộ Khoa học và Công nghệ](https://mst.gov.vn/ai-viet-nam-tu-mo-rong-ha-tang-den-bai-toan-bien-cong-nghe-thanh-gia-tri-19726093007364899.htm). Các mốc dưới đây là thời gian trong bản chép keynote.
+AWS công bố sáu diễn giả trên trong phiên keynote; thông tin chi tiết về phần phát biểu khai mạc của Thứ trưởng Hoàng Minh được tham khảo thêm từ [Cổng thông tin Bộ Khoa học và Công nghệ](https://mst.gov.vn/ai-viet-nam-tu-mo-rong-ha-tang-den-bai-toan-bien-cong-nghe-thanh-gia-tri-19726093007364899.htm).
 
-### Key highlights
+### Nội dung nổi bật
 
 #### 1. Hạ tầng số và hệ sinh thái Cloud/AI tại Việt Nam
 
@@ -56,7 +56,7 @@ Trong phần chia sẻ của Eric Yeo, các ví dụ khách hàng cho thấy AI 
 
 Dr. Jens Lottner trình bày cách Techcombank dùng AI để thay đổi quy trình, thay vì chỉ bổ sung một công cụ riêng lẻ. Các ví dụ gồm phối hợp các bước từ yêu cầu phần mềm đến phát triển và kiểm thử; dùng agent kết nối bộ phận vận hành với chăm sóc khách hàng khi xử lý sự cố; và hỗ trợ nhân viên tuyến đầu chuẩn bị thông tin cho khách hàng.
 
-Phần trình bày cũng nhấn mạnh vai trò của nền tảng điều phối, quản trị quyền truy cập, lựa chọn mô hình, đào tạo nhân sự và đo lường hiệu quả. Tên một công cụ phát triển phần mềm trong transcript không rõ, nên tôi ghi lại theo chức năng thay vì gán tên sản phẩm chưa xác minh. Những ví dụ và mức cải thiện được nêu là thông tin diễn giả trình bày, không phải kết quả do tôi triển khai.
+Phần trình bày cũng nhấn mạnh vai trò của nền tảng điều phối nội bộ, quản trị quyền truy cập, lựa chọn mô hình, đào tạo nhân sự và đo lường hiệu quả triển khai.
 
 #### 4. Werner Vogels: invisible engineering phía sau dịch vụ
 
@@ -74,7 +74,7 @@ Trong phần chia sẻ về nền tảng Katalon, diễn giả nhắc đến Ama
 
 #### 6. Validation debt và trách nhiệm kỹ thuật
 
-Khi kết thúc keynote, Werner Vogels nhấn mạnh validation debt — phần công việc kiểm chứng còn tồn đọng khi phần mềm được tạo nhanh hơn khả năng xác minh. Tôi rút ra rằng tăng tốc phát triển cần đi kèm kỷ luật kiểm thử, bằng chứng có thể truy vết và trách nhiệm rõ ràng. Những công việc nền tảng có thể ít được nhìn thấy, nhưng chúng góp phần làm cho phần mềm đáng tin cậy hơn.
+Khi kết thúc keynote, Werner Vogels nhấn mạnh khái niệm validation debt (phần công việc kiểm chứng bị dồn lại khi tốc độ viết phần mềm vượt quá khả năng xác minh). Tôi rút ra rằng tăng tốc phát triển cần đi kèm kỷ luật kiểm thử, bằng chứng có thể truy vết và trách nhiệm rõ ràng. Những công việc nền tảng có thể ít được nhìn thấy, nhưng chúng góp phần làm cho phần mềm đáng tin cậy hơn.
 
 ### Bài học rút ra
 
@@ -108,7 +108,7 @@ Tôi tham dự AWS Cloud and AI Day qua watch party tại TP.HCM và theo dõi k
 
 ### Tài liệu tham khảo
 
-- [AWS Cloud and AI Day Hanoi — sự kiện và diễn giả](https://aws.amazon.com/vi/events/cloud-day-hanoi/)
-- [AWS Cloud Day Hanoi — thông tin watch party tại TP.HCM](https://apj.awsevents.com/sites/aws-cloud-day-hanoi-watch-party-attendee)
-- [Bộ Khoa học và Công nghệ — phát biểu khai mạc của Thứ trưởng Hoàng Minh](https://mst.gov.vn/ai-viet-nam-tu-mo-rong-ha-tang-den-bai-toan-bien-cong-nghe-thanh-gia-tri-19726093007364899.htm)
-- [Kha Van trên AWS Builder Center — góc nhìn cộng đồng về Cloud và AI tại Hà Nội](https://builder.aws.com/content/3KMpKxUhRFeSlclpmwu5ZxBQBYL/aws-cloud-and-ai-day-hanoi-2026-building-for-the-next-phase-of-cloud-and-ai)
+- [AWS Cloud and AI Day Hanoi: sự kiện và diễn giả](https://aws.amazon.com/vi/events/cloud-day-hanoi/)
+- [AWS Cloud Day Hanoi: thông tin watch party tại TP.HCM](https://apj.awsevents.com/sites/aws-cloud-day-hanoi-watch-party-attendee)
+- [Bộ Khoa học và Công nghệ: phát biểu khai mạc của Thứ trưởng Hoàng Minh](https://mst.gov.vn/ai-viet-nam-tu-mo-rong-ha-tang-den-bai-toan-bien-cong-nghe-thanh-gia-tri-19726093007364899.htm)
+- [Kha Van trên AWS Builder Center: góc nhìn cộng đồng về Cloud và AI tại Hà Nội](https://builder.aws.com/content/3KMpKxUhRFeSlclpmwu5ZxBQBYL/aws-cloud-and-ai-day-hanoi-2026-building-for-the-next-phase-of-cloud-and-ai)

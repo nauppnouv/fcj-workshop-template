@@ -24,8 +24,8 @@ pre: " <b> 4.1. </b> "
 
 | Order | Speaker | Position | Contribution to the event |
 | --- | --- | --- | --- |
-| 1 | [Hung Gia Nguyen](https://www.linkedin.com/in/jotaguy/) | Head of Solutions Architect, AWS Vietnam and Cambodia | Opened the program, introduced Buildrathon, and explained its purpose and direction. |
-| 2 | [Truong Nhat Bui](https://www.linkedin.com/in/dominicbui0000/) | Tech Lead, CMC Global | Followed with a technical presentation, including an example AI-enabled Slack bot architecture, and answered questions. |
+| 1 | [Nguyen Gia Hung](https://www.linkedin.com/in/jotaguy/) | Head of Solutions Architect, AWS Vietnam and Cambodia | Opened the program, introduced Buildrathon, and explained its purpose and direction. |
+| 2 | [Bui Nhat Truong](https://www.linkedin.com/in/dominicbui0000/) | Tech Lead, CMC Global | Followed with a technical presentation, including an example AI-enabled Slack bot architecture, and answered questions. |
 
 The opening presentation established the context for the program. The subsequent session brought the discussion to a concrete software architecture. This sequence helped connect the program introduction with an example from technical practice.
 
@@ -33,7 +33,7 @@ The opening presentation established the context for the program. The subsequent
 
 #### 1. Program introduction and Buildrathon orientation
 
-Nguyễn Gia Hưng introduced the program and the Buildrathon challenge. The kickoff provided context for the learning journey and the outcomes participants would work toward. The [published event description](https://luma.com/8fe9vvps) also outlined the challenge's objectives and judging criteria.
+Nguyen Gia Hung introduced the program and the Buildrathon challenge. The kickoff provided context for the learning journey and the outcomes participants would work toward. The [published event description](https://luma.com/8fe9vvps) also outlined the challenge's objectives and judging criteria.
 
 The presentation materials included an overview of AWS's presence in Vietnam, organized around investment in local talent, infrastructure, and future skills. This gave the opening session a broader context for developing cloud and AI capabilities.
 
@@ -54,7 +54,7 @@ The diagram brought attention to several parts of an AI application: the channel
 
 #### 3. Questions and direct exchange with the speaker
 
-After listening to the presentations, I asked Nhật Trường Bui questions during the discussion. This was my direct contribution to the session and an opportunity to exchange with a Tech Lead from CMC Global.
+After listening to the presentations, I asked Bui Nhat Truong questions during the discussion. This was my direct contribution to the session and an opportunity to exchange with a Tech Lead from CMC Global.
 
 ### Key takeaways
 
@@ -68,7 +68,7 @@ Possible follow-up activities include revisiting the photographed diagram, mappi
 
 ### Event experience
 
-I attended as a listener, followed the program introduction and technical presentation, asked Nhật Trường Bui questions, and received a gift. The accompanying photos record the presentations and gift presentation.
+I attended as a listener, followed the program introduction and technical presentation, asked Bui Nhat Truong questions, and received a gift. The accompanying photos record the presentations and gift presentation.
 
 The registration page listed a hands-on AI Agent Challenge, but it was not held at the event I attended. My participation therefore consisted of listening and asking questions; I did not build or test an AI agent during the event.
 

@@ -54,7 +54,7 @@ Sơ đồ làm rõ những phần cần quan tâm khi đọc một kiến trúc 
 
 #### 3. Đặt câu hỏi và trao đổi trực tiếp với diễn giả
 
-Sau khi lắng nghe các phần trình bày, tôi đặt câu hỏi cho anh Nhật Trường Bui trong phiên trao đổi. Đây là hoạt động tôi trực tiếp tham gia, đồng thời là cơ hội trao đổi với một Tech Lead tại CMC Global.
+Sau khi lắng nghe các phần trình bày, tôi đặt câu hỏi cho anh Bùi Nhật Trường trong phiên trao đổi. Đây là hoạt động tôi trực tiếp tham gia, đồng thời là cơ hội trao đổi với một Tech Lead tại CMC Global.
 
 ### Bài học rút ra
 
@@ -68,7 +68,7 @@ Từ nội dung trình bày, các hướng tìm hiểu tiếp theo gồm xem l�
 
 ### Trải nghiệm tham dự
 
-Tôi tham dự với vai trò người nghe, theo dõi phần giới thiệu chương trình và phần chia sẻ kỹ thuật, đặt câu hỏi cho anh Nhật Trường Bui, đồng thời nhận được quà tại sự kiện. Các ảnh bên dưới ghi lại buổi chia sẻ và phần trao quà.
+Tôi tham dự với vai trò người nghe, theo dõi phần giới thiệu chương trình và phần chia sẻ kỹ thuật, đặt câu hỏi cho anh Bùi Nhật Trường, đồng thời nhận được quà tại sự kiện. Các ảnh bên dưới ghi lại buổi chia sẻ và phần trao quà.
 
 Trang đăng ký có liệt kê hoạt động thực hành AI Agent Challenge, nhưng phần này không diễn ra trong sự kiện mà tôi tham dự. Hoạt động thực tế của tôi là lắng nghe và đặt câu hỏi; tôi không xây dựng hay kiểm thử AI Agent tại sự kiện.
 

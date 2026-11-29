@@ -6,14 +6,14 @@ chapter: false
 pre: " <b> 3.3. </b> "
 ---
 
-# Should product browsing and order placement share the same backend group during flash-sale peak hours?
+## Should product browsing and order placement share the same backend group during flash-sale peak hours?
 
 - **Published:** November 19, 2026.
 - **Author:** Nhat Nguyen (NightFuryV team member).
 - **Original post:** [View the Facebook post](https://www.facebook.com/share/p/1J4pG2kSVh/).
 - **Original post language:** Vietnamese. The article below is an English translation.
 
-In an earlier post, I discussed a case where a website already had a Load Balancer and extra EC2 instances yet remained slow due to a database bottleneck. This time, let us look at peak traffic from another angle: during a flash sale, some users are only browsing products while others are placing orders—should both types of requests be handled by the same backend group?
+In an earlier post, I discussed a case where a website already had a Load Balancer and extra EC2 instances yet remained slow due to a database bottleneck. This time, let us look at peak traffic from another angle: during a flash sale, some users are only browsing products while others are placing orders: should both types of requests be handled by the same backend group?
 
 **The problem:** An e-commerce site launches a flash sale. Users visit product pages simultaneously, refresh repeatedly, and click to place orders. Traffic surges, but not every request performs the same work: some users are only checking prices, while others are creating orders. If both flows compete on the same busy backend group, shoppers who have already selected an item may still face long waits at checkout. Beyond simply adding more servers, can we separate these two flows and allocate resources according to each workload's needs?
 
@@ -31,7 +31,7 @@ One detail is easy to misunderstand: rule **priority** only determines the order
 
 ### What do we gain from separating them?
 
-If the `Catalog` group becomes busy because many shoppers keep browsing and refreshing product pages, we can add EC2 capacity specifically to `Catalog` instead of scaling order-processing instances as well. If Auto Scaling is introduced later, each functional group can use its own Auto Scaling group and scaling policy. That requires additional design—creating two target groups alone does not make the ALB scale instances automatically.
+If the `Catalog` group becomes busy because many shoppers keep browsing and refreshing product pages, we can add EC2 capacity specifically to `Catalog` instead of scaling order-processing instances as well. If Auto Scaling is introduced later, each functional group can use its own Auto Scaling group and scaling policy. That requires additional design, since creating two target groups alone does not make the ALB scale instances automatically.
 
 Separation must also exist at the application layer. If the exact same EC2 instances running the entire monolithic backend are registered in both target groups, both flows still share the same compute resources. In the model examined here, the two groups run on separate EC2 instances and each group's application handles its respective paths. Changing listener rules alone does not split a backend into two independent parts.
 
@@ -43,7 +43,7 @@ Furthermore, maintaining more backend groups means managing additional deploymen
 
 To test whether this approach helps in practice, I would run two scenarios: first ramp up product-browsing requests alone, then sustain that load while sending order-creation requests. By observing `TargetResponseTime` and `HTTPCode_Target_5XX_Count` per target group alongside application logs and successful order counts, we could verify whether isolating the groups keeps checkout more stable. At present, this post analyzes the architectural model and does not include load-test results.
 
-What stands out to me is how an ALB lets us steer different request types to purpose-fitted backend groups—yet deciding *when* and *how far* to split still depends on how the application works and where the real bottleneck lies. When a website starts slowing down during peak hours, would you add servers across the whole backend first or identify which feature generates most of the load?
+What stands out to me is how an ALB lets us steer different request types to purpose-fitted backend groups, yet deciding *when* and *how far* to split still depends on how the application works and where the real bottleneck lies. When a website starts slowing down during peak hours, would you add servers across the whole backend first or identify which feature generates most of the load?
 
 References:
 
@@ -51,5 +51,3 @@ References:
 - [Condition types for listener rules: Path conditions](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/rule-condition-types.html#path-conditions)
 - [CloudWatch metrics for your Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-cloudwatch-metrics.html)
 - [Use Elastic Load Balancing with EC2 Auto Scaling](https://docs.aws.amazon.com/autoscaling/ec2/userguide/autoscaling-load-balancer.html)
-
-#AWS #LoadBalancing #ApplicationLoadBalancer #EC2 #AutoScaling #CloudWatch #AWSStudyGroupVN

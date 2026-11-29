@@ -139,6 +139,7 @@ Workshop hiện triển khai API trên EC2 + ALB + Auto Scaling. Theo góp ý c�
 | Reliability | Hai AZ, health check của ALB kết hợp Auto Scaling thay instance, RDS Multi-AZ và backup tự động trong mùa thi, SQS retry với DLQ, consumer idempotent và outbox |
 | Performance Efficiency | CloudFront cache file tĩnh, xử lý AI bất đồng bộ, Auto Scaling theo tải, S3 Gateway Endpoint cho lưu lượng file |
 | Cost Optimization | Mở rộng và thu nhỏ theo mùa, serverless trả theo lượt dùng cho AI và hàng đợi, tận dụng Free Tier, instance burstable đúng kích thước, cảnh báo Budgets và checklist dọn dẹp |
+| Sustainability | Dùng dòng chip ARM Graviton tiết kiệm năng lượng cho database (db.t4g.micro), xử lý AI theo sự kiện trên Lambda không chạy rỗi, đi qua S3 Gateway Endpoint giảm chặng mạng và thu nhỏ hoặc tắt tầng runtime ngoài mùa thi |
 
 #### Thiết kế thành phần
 - **Frontend:** React 18 + TypeScript + Vite. VITE\_API\_URL được gán lúc build trong CI. Asset có hash được cache lâu; index.html cache ngắn và được invalidate sau mỗi lần deploy.
@@ -172,19 +173,19 @@ Các tuần dưới đây là tuần thực tập, tính từ Thứ Hai 14/09/20
 
 | Tuần thực tập | Khoảng thời gian | Nội dung dự án | Đầu ra / mốc mục tiêu |
 |---|---|---|---|
-| Tuần 1–4 | 14/09–11/10/2026 | Học nền tảng AWS và tham gia các hoạt động đã ghi trong worklog. | Kiến thức và materials làm cơ sở cho dự án. |
+| Tuần 1–4 | 14/09–11/10/2026 | Học nền tảng AWS và tham gia các hoạt động đã ghi trong worklog. | Kiến thức nền tảng và tài liệu phục vụ chuẩn bị dự án. |
 | Tuần 5 | 12–18/10/2026 | Khởi động hướng phát triển từ SEAL sang FCAJ Hackathon; rà soát hệ thống kế thừa và phân chia các phần việc ban đầu. | Repository, định hướng và các issue khảo sát ban đầu. |
 | Tuần 6 (Week 1 dự án) | 19–25/10/2026 | Khảo sát bài toán, xác định phạm vi, phân công proposal, phác thảo kiến trúc và đầu vào chi phí. | Bản proposal và tiêu chí demo để nhóm rà soát. |
 | Tuần 7–8 | 26/10–08/11/2026 | PoC với EC2, RDS, S3, SQS và CloudFront; Flyway baseline, contract AI job và mock worker. | Mục tiêu có một AI job chạy trọn luồng PoC, kèm log và kết quả kiểm thử. |
 | Tuần 9–10 | 09–22/11/2026 | CI/CD với OIDC, ECR và Run Command; Lambda AI worker gọi DeepSeek, SES và Parameter Store. | Mục tiêu triển khai theo image digest và tích hợp xử lý AI bất đồng bộ. |
 | Tuần 11 | 23–29/11/2026 | Hoàn thiện v3: ALB + Auto Scaling, private subnet, NAT, WAF, cấu hình RDS theo chế độ vận hành, monitoring và Budgets. Rà soát bảo mật, kiểm thử tải/failover/restore; hoàn thiện workshop, demo, chi phí, bàn giao và checklist dọn dẹp. | Chốt phạm vi và bàn giao dự án chậm nhất 29/11/2026; kết quả test/demo phải có minh chứng. |
-| Tuần 12–14 | 30/11–14/12/2026 | | |
+| Tuần 12–14 | 30/11–14/12/2026 | Duy trì môi trường demo trong thời gian đánh giá, theo dõi cảnh báo AWS Budgets và thực hiện checklist xóa toàn bộ tài nguyên sau khi chấm xong. | Hoàn tất hỗ trợ chấm bài/demo và dọn sạch tài nguyên AWS, không còn chi phí tính theo giờ. |
 
 **Các mốc mục tiêu:** proposal và phạm vi ở Tuần 6; PoC trọn luồng ở Tuần 8; CI/CD và AI ở Tuần 10; hoàn thiện v3, kiểm thử, tài liệu và bàn giao trong Tuần 11, trước hoặc trong ngày 29/11/2026.
 
 #### 6. Ước tính ngân sách
 
-Các số liệu dưới đây là dự toán và giả định từ tài liệu proposal được cung cấp, không phải hóa đơn thực tế. Free Tier, credit và đơn giá cần được đối chiếu theo tài khoản và thời điểm vận hành.
+Các số liệu dưới đây là dự toán chi phí dựa trên giả định kiến trúc của nhóm chứ không phải hóa đơn thanh toán thực tế; mức phí phát sinh phụ thuộc vào điều kiện Free Tier, gói AWS Credit áp dụng và thời gian vận hành.
 
 Ước tính cho **ap-southeast-1**, giá on-demand, 730 giờ mỗi tháng, trước credit và thuế. Có hai chế độ vận hành: **giữa các mùa** (1 instance API, 1 NAT, RDS Single-AZ) và **mùa thi** (2 instance API, 2 NAT, RDS Multi-AZ). Bảng dự toán chi tiết được lập trên AWS Pricing Calculator với cùng thông số đầu vào: [giữa các mùa](https://calculator.aws/#/estimate?id=3e1217ee16a09c0ad04b2b440b5b804da413ac03) (130,80 USD/tháng) và [mùa thi](https://calculator.aws/#/estimate?id=f8aacf3bec82418faf417658ccbd51a097d02c64) (230,29 USD/tháng). Hai estimate này chỉ gồm hạ tầng AWS; SQS, Lambda, SES, SNS nằm trong free tier và DeepSeek là chi phí bên ngoài nên được cộng riêng trong bảng dưới. Bảng dưới đây là bảng phân tích sơ bộ dùng làm đầu vào.
 

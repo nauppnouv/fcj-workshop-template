@@ -21,8 +21,8 @@ During my internship, I attended three technology events and learned more about 
 
 ---
 
-### [Event 2: AWS Cloud and AI Day Hanoi 2026 — HCMC Watch Party](4.2-event2/)<br>
-&emsp;**Event Name:** AWS Cloud and AI Day Hanoi 2026 — HCMC Watch Party<br>
+### [Event 2: AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](4.2-event2/)<br>
+&emsp;**Event Name:** AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party<br>
 
 &emsp;**Date & Time:** 09:00 a.m., September 29, 2026<br>
 

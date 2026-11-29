@@ -12,7 +12,7 @@ Below are my personal reflections and feedback after participating in the **Firs
 
 #### 1. Working and Learning Environment
 
-FCAJ events, meetups, and community sessions were organized in a very structured and professional manner. Throughout the project, my team combined online meetings on Discord, in-person working sessions at coffee shops, and study days at the office venue. One minor inconvenience in daily logistics was not being able to use the microwave in the pantry area—though I completely understand this limitation since FCAJ borrows the building's event space to provide a study venue for students.
+FCAJ events, meetups, and community sessions were organized in a very structured and professional manner. Throughout the project, my team combined online meetings on Discord, in-person working sessions at coffee shops, and study days at the office venue. One minor inconvenience in daily logistics was not being able to use the microwave in the pantry area, though I completely understand this limitation since FCAJ borrows the building's event space to provide a study venue for students.
 
 #### 2. Support from Mentor / Team Admin
 

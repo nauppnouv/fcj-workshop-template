@@ -38,12 +38,12 @@ Trong tuần thứ hai (21/09/2026–25/09/2026), tôi học các chủ đề AW
 
 ### Bài học rút ra sau khi học
 
-- Tôi rút ra rằng khi phân tích kết nối, cần lần theo toàn bộ đường đi của traffic: địa chỉ và subnet, route table, cổng mạng, security group, NACL và dịch vụ đích. Có route phù hợp chưa đủ để kết luận kết nối sẽ thành công.
-- Tôi phân biệt được Security Group có trạng thái với Network ACL không lưu trạng thái. Vì vậy, khi dùng NACL, tôi cần xem xét cả rule cho lưu lượng đi và chiều phản hồi, cùng thứ tự đánh giá rule.
-- Tôi hiểu public/private là đặc điểm của đường định tuyến của subnet; việc một EC2 có public IP là yếu tố riêng. Tôi cũng rút ra cần quy hoạch CIDR từ sớm để hạn chế xung đột khi kết nối nhiều mạng; AWS cho phép liên kết thêm secondary CIDR trong các điều kiện phù hợp.
-- EICE giúp tôi hiểu một phương thức quản trị EC2 private qua private IP mà không cần gán public IP cho máy đích. Tuy vậy, quyền IAM, security group và routing vẫn cần được cấu hình phù hợp.
-- Tôi phân biệt được hướng truy vấn của Route 53 inbound và outbound endpoint. Một lần truy vấn thành công chỉ xác nhận luồng đã thử; cần kiểm tra riêng từng hướng và khả năng truy cập ứng dụng khi phạm vi yêu cầu rộng hơn.
-- Tôi rút ra cleanup là một phần của quy trình lab. Trước khi xóa, cần nhận diện tài nguyên do stack quản lý và tài nguyên tạo riêng, rồi xử lý theo quan hệ phụ thuộc.
+- Khi kiểm tra lỗi kết nối mạng, cần rà trọn đường đi của gói tin qua subnet, route table, gateway, Security Group, NACL và dịch vụ đích vì cấu hình route đúng vẫn có thể bị chặn ở tầng tường lửa.
+- Security Group có trạng thái (stateful) còn Network ACL không lưu trạng thái (stateless), nên khi dùng NACL phải mở cả chiều đi lẫn chiều phản hồi và chú ý thứ tự số rule.
+- Public hay private là đặc tính định tuyến của subnet, tách biệt với việc EC2 có public IP hay không. Quy hoạch dải CIDR không chồng lấn từ đầu giúp tránh vướng khi nối nhiều mạng sau này, dù AWS vẫn hỗ trợ gắn thêm secondary CIDR.
+- EC2 Instance Connect Endpoint (EICE) cho phép quản trị máy private qua private IP mà không cần gán public IP, miễn là quyền IAM, security group và tuyến mạng khớp nhau.
+- Inbound và outbound endpoint của Route 53 Resolver phục vụ hai chiều truy vấn ngược nhau, nên cần kiểm tra riêng từng chiều DNS cũng như kết nối thực tế tới ứng dụng.
+- Dọn dẹp tài nguyên là bước bắt buộc sau mỗi lab: tách rõ tài nguyên thuộc CloudFormation stack với tài nguyên tạo tay giúp xóa đúng thứ tự phụ thuộc và tránh sót phí.
 
 ### Bước tiếp theo
 

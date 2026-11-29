@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3.2. </b> "
 ---
 
-# Lambda còn dư concurrency, vì sao vẫn bị throttle?
+## Lambda còn dư concurrency, vì sao vẫn bị throttle?
 
 - **Ngày đăng:** 30/10/2026.
 - **Bài đăng gốc:** [Xem bài viết trên Facebook](https://www.facebook.com/share/p/1FuMTc6Dtk/).
@@ -46,7 +46,7 @@ Trong ví dụ này, tăng quota concurrency lên ít nhất 3.000 sẽ nâng gi
 
 Tuy nhiên, vẫn cần kiểm tra thêm:
 
-- Function có được cấu hình **reserved concurrency** — mức concurrency dành riêng đồng thời giới hạn function — hay không.
+- Function có được cấu hình **reserved concurrency** (mức concurrency dành riêng đồng thời là trần giới hạn của function đó) hay không.
 - Tải có tăng đột ngột vượt tốc độ scale của function hay không.
 - Các function khác trong cùng Region đang sử dụng hoặc được cấp bao nhiêu concurrency.
 
@@ -67,7 +67,5 @@ Một điểm dễ bỏ sót: request bị throttle không được tính vào `
 
 Nguồn tham khảo:
 
-- [AWS Lambda — Understanding concurrency](https://docs.aws.amazon.com/lambda/latest/dg/lambda-concurrency.html)
-- [AWS Lambda — CloudWatch metrics](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-metrics-types.html)
-
-#AWS #AWSStudyGroup #FCAJ #AWSLambda #Serverless #CloudWatch
+- [AWS Lambda: Understanding concurrency](https://docs.aws.amazon.com/lambda/latest/dg/lambda-concurrency.html)
+- [AWS Lambda: CloudWatch metrics](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-metrics-types.html)

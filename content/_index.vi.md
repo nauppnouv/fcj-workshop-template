@@ -9,6 +9,8 @@ chapter: false
 ### Thông tin sinh viên:
 &emsp; **Họ và tên:** Trần Vương Quân
 
+&emsp; **Mã sinh viên:** SE200931
+
 &emsp; **Số điện thoại:** 0963363246
 
 &emsp; **Email:** tranvuongquan2707@gmail.com

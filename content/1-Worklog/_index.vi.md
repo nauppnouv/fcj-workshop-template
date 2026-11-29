@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Trang này tổng hợp nhật ký công việc 12 tuần của tôi trong kỳ thực tập tại chương trình **First Cloud AI Journey** (từ `14/09/2026` đến `14/12/2026`) cùng nhóm **NightFuryV**. Bốn tuần đầu tập trung vào kiến thức nền tảng và thực hành các dịch vụ cốt lõi trên AWS; từ Tuần 5 đến Tuần 11, tôi học chọn lọc theo bài toán thực tế và phụ trách mảng **Backend 2** cho dự án **FCAJ Hackathon System**, đồng thời chia sẻ bài viết kỹ thuật và hoàn thiện bộ tài liệu bàn giao cùng nhóm.
+Trang này tổng hợp nhật ký công việc 12 tuần của tôi trong kỳ thực tập tại chương trình **First Cloud AI Journey** (từ `14/09/2026` đến `14/12/2026`) cùng nhóm **NightFuryV**. Bốn tuần đầu tập trung vào kiến thức nền tảng và thực hành các dịch vụ cốt lõi trên AWS; từ Tuần 5 đến Tuần 11, tôi học chọn lọc theo bài toán thực tế và phụ trách mảng **Backend 2** cho dự án **FCAJ Hackathon System** (**SEAL Hackathon Management System**), đồng thời chia sẻ bài viết kỹ thuật và hoàn thiện bộ tài liệu bàn giao cùng nhóm.
 
 **Tuần 1 (14/09/2026 – 18/09/2026):** [Nền tảng điện toán đám mây, hạ tầng toàn cầu AWS, IAM/MFA, AWS Budgets và Well-Architected Framework](1.1-week1/)
 
@@ -28,6 +28,6 @@ Trang này tổng hợp nhật ký công việc 12 tuần của tôi trong kỳ 
 
 **Tuần 10 (16/11/2026 – 20/11/2026):** [Rà quy ước tích hợp AI worker qua SQS/S3, hệ thống hóa nhật ký PoC, hoàn thiện Event 3 và đối chiếu định tuyến ALB cùng dự toán chi phí](1.10-week10/)
 
-**Tuần 11 (23/11/2026 – 27/11/2026):** [Chốt và hoàn thành dự án FCAJ Hackathon System, bàn giao tư liệu Backend 2 cho Proposal/Workshop, xuất bản Blog 2–3 và hoàn thành đánh giá cuối kỳ](1.11-week11/)
+**Tuần 11 (23/11/2026 – 27/11/2026):** [Chốt và hoàn thành dự án FCAJ Hackathon System (SEAL), đóng gói phần Backend 2 vào bộ Proposal/Workshop v3 của nhóm, bổ sung Blog 2–3 lên báo cáo và hoàn thành đánh giá cuối kỳ](1.11-week11/)
 
-**Tuần 12 (30/11/2026 – 04/12/2026):** [Sẽ được cập nhật sau](1.12-week12/)
+**Tuần 12 (30/11/2026 – 04/12/2026):** [Kế hoạch duy trì môi trường demo phục vụ chấm bài, theo dõi chi phí và dọn dẹp tài nguyên AWS cuối kỳ](1.12-week12/)

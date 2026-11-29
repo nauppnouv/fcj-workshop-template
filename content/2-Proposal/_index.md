@@ -139,6 +139,7 @@ The Workshop currently deploys the API on EC2 + ALB + Auto Scaling. Following fe
 | Reliability | Two AZs, ALB health checks with Auto Scaling replacement, RDS Multi-AZ and automated backups in contest season, SQS retries with DLQs, idempotent consumers and outbox |
 | Performance Efficiency | CloudFront caching for static files, asynchronous AI processing, Auto Scaling by load, S3 Gateway Endpoint for file traffic |
 | Cost Optimization | Seasonal scale up and down, serverless pay-per-use for AI and queues, Free Tier usage, right-sized burstable instances, Budgets alerts and clean-up checklist |
+| Sustainability | ARM-based Graviton database instance (db.t4g.micro), event-driven Lambda AI worker with zero idle compute, S3 Gateway Endpoint avoiding extra NAT hops, and scaling down or deleting runtime resources between contest seasons |
 
 #### Component Design
 - **Frontend:** React 18 + TypeScript + Vite. VITE\_API\_URL is set at build time in CI. Hashed assets are cached long; index.html is short-cached and invalidated after each deploy.
@@ -166,25 +167,25 @@ The Workshop currently deploys the API on EC2 + ALB + Auto Scaling. Following fe
 
 #### 5. Timeline & Milestones
 
-**Internship period:** 14 September–14 December 2026. **Project end date:** 29 November 2026.
+**Internship period:** September 14–December 14, 2026. **Project end date:** November 29, 2026.
 
-The weeks below are internship weeks, starting on Monday, 14 September 2026. Project Week 1 corresponds to internship Week 6. This table sets out the plan and handover criteria; completion of each item is assessed against deployment results and test evidence.
+The weeks below are internship weeks, starting on Monday, September 14, 2026. Project Week 1 corresponds to internship Week 6. This table sets out the plan and handover criteria; completion of each item is assessed against deployment results and test evidence.
 
 | Internship week | Dates | Project activities | Deliverables / target milestone |
 |---|---|---|---|
-| Weeks 1–4 | 14 September–11 October 2026 | AWS foundation learning and participation in the activities recorded in the worklog. | Knowledge and materials supporting project preparation. |
-| Week 5 | 12–18 October 2026 | Start the SEAL-to-FCAJ Hackathon direction; review the inherited system and initial work areas. | Repository, initial direction and research issues. |
-| Week 6 (Project Week 1) | 19–25 October 2026 | Review the problem, define scope, assign proposal inputs, draft the architecture and collect cost assumptions. | Proposal draft and demo criteria for team review. |
-| Weeks 7–8 | 26 October–8 November 2026 | PoC with EC2, RDS, S3, SQS and CloudFront; Flyway baseline, AI job contract and mock worker. | Target one end-to-end PoC AI job with logs and test results. |
-| Weeks 9–10 | 9–22 November 2026 | CI/CD with OIDC, ECR and Run Command; Lambda AI worker using DeepSeek, SES and Parameter Store. | Target deployment by image digest and asynchronous AI integration. |
-| Week 11 | 23–29 November 2026 | Finalize v3: ALB + Auto Scaling, private subnets, NAT, WAF, RDS operating modes, monitoring and Budgets. Review security, load/failover/restore tests; finalize the workshop, demo, cost report, handover and cleanup checklist. | Close scope and hand over the project by 29 November 2026; support test/demo results with evidence. |
-| Weeks 12–14 | 30 November–14 December 2026 | | |
+| Weeks 1–4 | September 14–October 11, 2026 | AWS foundation learning and participation in the activities recorded in the worklog. | Knowledge and materials supporting project preparation. |
+| Week 5 | October 12–18, 2026 | Start the SEAL-to-FCAJ Hackathon direction; review the inherited system and initial work areas. | Repository, initial direction and research issues. |
+| Week 6 (Project Week 1) | October 19–25, 2026 | Review the problem, define scope, assign proposal inputs, draft the architecture and collect cost assumptions. | Proposal draft and demo criteria for team review. |
+| Weeks 7–8 | October 26–November 8, 2026 | PoC with EC2, RDS, S3, SQS and CloudFront; Flyway baseline, AI job contract and mock worker. | Target one end-to-end PoC AI job with logs and test results. |
+| Weeks 9–10 | November 9–22, 2026 | CI/CD with OIDC, ECR and Run Command; Lambda AI worker using DeepSeek, SES and Parameter Store. | Target deployment by image digest and asynchronous AI integration. |
+| Week 11 | November 23–29, 2026 | Finalize v3: ALB + Auto Scaling, private subnets, NAT, WAF, RDS operating modes, monitoring and Budgets. Review security, load/failover/restore tests; finalize the workshop, demo, cost report, handover and cleanup checklist. | Close scope and hand over the project by November 29, 2026; support test/demo results with evidence. |
+| Weeks 12–14 | November 30–December 14, 2026 | Maintain the demo environment during evaluation, monitor AWS Budgets alerts, and execute the full resource cleanup checklist after assessment. | Evaluation support completed and all AWS resources removed with zero leftover hourly charges. |
 
-**Target milestones:** proposal and scope in Week 6; end-to-end PoC in Week 8; CI/CD and AI in Week 10; v3, tests, documentation and handover in Week 11, no later than 29 November 2026.
+**Target milestones:** proposal and scope in Week 6; end-to-end PoC in Week 8; CI/CD and AI in Week 10; v3, tests, documentation and handover in Week 11, no later than November 29, 2026.
 
 #### 6. Budget Estimation
 
-The figures below are estimates and assumptions from the supplied proposal, rather than actual invoices. Free Tier eligibility, credits and rates need to be checked for the account and operating period.
+The figures below are pre-deployment cost estimates based on our architecture assumptions rather than final billing invoices; actual charges depend on Free Tier eligibility, applied AWS credits, and operating hours.
 
 Estimate for **ap-southeast-1**, on-demand prices, 730 hours per month, before credits and taxes. Two operating modes are priced: **off-season** (1 API instance, 1 NAT, RDS Single-AZ) and **contest season** (2 API instances, 2 NAT, RDS Multi-AZ). The detailed estimate is built in the AWS Pricing Calculator with the same inputs: [off-season](https://calculator.aws/#/estimate?id=3e1217ee16a09c0ad04b2b440b5b804da413ac03) (USD 130.80 per month) and [contest season](https://calculator.aws/#/estimate?id=f8aacf3bec82418faf417658ccbd51a097d02c64) (USD 230.29 per month). These two estimates cover AWS infrastructure only; SQS, Lambda, SES and SNS stay within the free tier and DeepSeek is an external cost, so they are added separately in the table below. The table below is the preliminary breakdown used as input.
 

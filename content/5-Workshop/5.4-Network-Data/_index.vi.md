@@ -38,7 +38,7 @@ nslookup -type=NS <DOMAIN> 8.8.8.8
 |---|---|---|
 | Tên miền gốc → CloudFront | A, AAAA (alias) | [5.6](../5.6-edge-security/), stack edge |
 | `origin.` → ALB | A (alias) | [5.5](../5.5-compute-origin/), stack runtime |
-| `_…` xác thực chứng chỉ ACM (hai chứng chỉ: us-east-1 và ap-southeast-1) | CNAME | Bước 2 bên dưới và stack edge |
+| `_…` xác thực chứng chỉ ACM (hai chứng chỉ: us-east-1 và ap-southeast-1) | CNAME | Bước 3 bên dưới và stack edge |
 | Ba bản ghi DKIM, `_dmarc`, `mail.` (MX và SPF cho MAIL FROM) | CNAME, TXT, MX | [5.8](../5.8-email-ses/), stack SES |
 
 #### Bước 2. Triển khai stack dữ liệu
@@ -101,7 +101,7 @@ aws cloudformation describe-stacks --region ap-southeast-1 --stack-name fcaj-v3-
 
 ![Resource map của VPC fcaj-v3](/images/5-Workshop/5.4-Network-Data/vpc-resource-map.png)
 
-*Resource map của VPC `fcaj-v3` (10.20.0.0/16) sau bước 2: sáu subnet chia đều cho hai AZ, mỗi tầng một route table.*
+*Resource map của VPC `fcaj-v3` (10.20.0.0/16) sau bước 3: sáu subnet chia đều cho hai AZ, mỗi tầng một route table.*
 
 - `v3-public`: route mặc định ra Internet Gateway, dùng cho ALB và NAT gateway.
 - `v3-app`: ba route, gồm local, `0.0.0.0/0` qua NAT gateway và prefix list S3 qua Gateway Endpoint (`vpce-…`), nên traffic tới S3 không đi qua NAT.

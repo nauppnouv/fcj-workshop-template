@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Trong kỳ thực tập tại **Công ty TNHH Amazon Web Services Việt Nam** (chương trình **Workforce Bootcamp - First Cloud AI Journey**) từ ngày **14/09/2026** đến ngày **14/12/2026**, tôi làm việc cùng nhóm **NightFuryV** và phụ trách mảng **Backend 2** cho dự án **FCAJ Hackathon System**.
+Trong kỳ thực tập tại **Công ty TNHH Amazon Web Services Việt Nam** (chương trình **Workforce Bootcamp - First Cloud AI Journey**) từ ngày **14/09/2026** đến ngày **14/12/2026**, tôi làm việc cùng nhóm **NightFuryV** và phụ trách mảng **Backend 2** cho dự án **FCAJ Hackathon System** (**SEAL Hackathon Management System**).
 
 Giai đoạn đầu thực sự khá vất vả với tôi và cả nhóm: số lượng dịch vụ AWS nhiều, lại là lần đầu tiên cả nhóm phối hợp dùng nhiều dịch vụ đám mây cùng lúc trong một hệ thống nên mất khá nhiều thời gian chỉ để hiểu đúng từng dịch vụ làm gì, đặt ở đâu và kết nối với nhau ra sao. Khâu khiến cả nhóm đau đầu nhất là thảo luận và thống nhất được kiến trúc tổng thể trước khi bắt tay vào dựng môi trường.
 

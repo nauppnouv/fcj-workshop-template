@@ -1,5 +1,5 @@
 ---
-title: "AWS Cloud and AI Day Hanoi 2026 — HCMC Watch Party"
+title: "AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party"
 date: 2026-09-29
 weight: 2
 chapter: false
@@ -20,7 +20,7 @@ pre: " <b> 4.2. </b> "
 
 On September 29, 2026, I attended the AWS Cloud and AI Day Hanoi watch party in Ho Chi Minh City and followed the keynote streamed from Hanoi. The presentations explored how organizations are applying cloud and AI, the engineering foundations behind reliable services, and the need to validate software as AI takes on a larger role in development. These topics helped me connect new technologies with practical concerns such as security, reliability, and engineering accountability.
 
-AWS promoted more than 30 sessions at the Hanoi event on agentic AI, data and analytics, application modernization, and industry solutions, alongside an expo and workshops. The watch party page listed the keynote and sessions from the Builders x AI track. This report focuses on the keynote, which is the portion covered by the transcript I provided.
+AWS promoted more than 30 sessions at the Hanoi event on agentic AI, data and analytics, application modernization, and industry solutions, alongside an expo and workshops. The watch party page listed the keynote and sessions from the Builders x AI track. This report focuses on the opening keynote streamed to the Ho Chi Minh City venue.
 
 ### Event objectives
 
@@ -40,7 +40,7 @@ AWS promoted more than 30 sessions at the Hanoi event on agentic AI, data and an
 | 5 | Dr. Werner Vogels | Chief Technology Officer, Amazon.com | Invisible engineering, cloud foundations, and system design decisions. |
 | 6 | Mai Le | Director of Product Management, Katalon | Software quality validation as AI accelerates development. |
 
-AWS lists all six as keynote speakers. The transcript contains very little of Deputy Minister Hoang Minh’s opening remarks, so that part is supplemented by the [Ministry of Science and Technology’s event report](https://mst.gov.vn/ai-viet-nam-tu-mo-rong-ha-tang-den-bai-toan-bien-cong-nghe-thanh-gia-tri-19726093007364899.htm). The times below refer to the supplied keynote transcript.
+AWS lists all six as keynote speakers; additional context for Deputy Minister Hoang Minh's opening remarks is referenced from the [Ministry of Science and Technology's event report](https://mst.gov.vn/ai-viet-nam-tu-mo-rong-ha-tang-den-bai-toan-bien-cong-nghe-thanh-gia-tri-19726093007364899.htm).
 
 ### Key highlights
 
@@ -56,7 +56,7 @@ Eric Yeo presented customer examples showing how AI can support concrete activit
 
 Dr. Jens Lottner described AI as a way to change how work is organized, rather than simply add a standalone tool. Examples included coordinating software requirements, development, and testing; using an agent to connect operations and customer service when resolving incidents; and helping frontline staff prepare information for customers.
 
-The presentation also highlighted orchestration platforms, access governance, model selection, staff training, and outcome measurement. The name of one software development tool is unclear in the transcript, so I have described its role without assigning an unverified product name. These examples and any reported improvements belong to the speaker’s presentation; they are not systems I implemented.
+The presentation also highlighted internal orchestration platforms, access governance, model selection, staff training, and outcome measurement across engineering teams.
 
 #### 4. Werner Vogels: the invisible engineering behind services
 
@@ -108,7 +108,7 @@ I attended the AWS Cloud and AI Day through the Ho Chi Minh City watch party and
 
 ### References
 
-- [AWS Cloud and AI Day Hanoi — event and speaker information](https://aws.amazon.com/events/cloud-day-hanoi/)
-- [AWS Cloud Day Hanoi — Ho Chi Minh City watch party](https://apj.awsevents.com/sites/aws-cloud-day-hanoi-watch-party-attendee)
-- [Vietnam Ministry of Science and Technology — Deputy Minister Hoang Minh’s remarks](https://mst.gov.vn/ai-viet-nam-tu-mo-rong-ha-tang-den-bai-toan-bien-cong-nghe-thanh-gia-tri-19726093007364899.htm)
-- [Kha Van on AWS Builder Center — community perspective on cloud and AI in Hanoi](https://builder.aws.com/content/3KMpKxUhRFeSlclpmwu5ZxBQBYL/aws-cloud-and-ai-day-hanoi-2026-building-for-the-next-phase-of-cloud-and-ai)
+- [AWS Cloud and AI Day Hanoi: event and speaker information](https://aws.amazon.com/events/cloud-day-hanoi/)
+- [AWS Cloud Day Hanoi: Ho Chi Minh City watch party](https://apj.awsevents.com/sites/aws-cloud-day-hanoi-watch-party-attendee)
+- [Vietnam Ministry of Science and Technology: Deputy Minister Hoang Minh’s remarks](https://mst.gov.vn/ai-viet-nam-tu-mo-rong-ha-tang-den-bai-toan-bien-cong-nghe-thanh-gia-tri-19726093007364899.htm)
+- [Kha Van on AWS Builder Center: community perspective on cloud and AI in Hanoi](https://builder.aws.com/content/3KMpKxUhRFeSlclpmwu5ZxBQBYL/aws-cloud-and-ai-day-hanoi-2026-building-for-the-next-phase-of-cloud-and-ai)

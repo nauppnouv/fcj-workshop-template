@@ -36,11 +36,11 @@ The learning activities are recorded by day, from Monday through Friday.
 
 ### Lessons learned
 
-- From the cloud and AWS infrastructure material, I learned that service and Region choices should account for workload needs, latency, data requirements, availability, and cost. This gave me a basis for evaluating architecture options for the future project.
-- I learned to distinguish the roles of the Console, CLI, and SDK. The CLI and SDK support automation, while access permissions and credentials still require careful management.
-- I understood how MFA, least-privilege IAM permissions, and suitable credentials complement each other. I concluded that identity security should be considered when preparing an AWS environment.
-- The AWS Budgets material helped me distinguish cost monitoring and alerts from a spending limit. I also learned that deleting a sample budget does not mean other AWS resources have been cleaned up.
-- From the AWS Support material, I learned that describing symptoms, impact, and relevant context makes a support request clearer. I distinguished initial response time from the time required to resolve an issue.
+- Choosing an AWS Region and service set depends on latency, data requirements, availability targets, and cost rather than defaulting to a single setup. This gives me concrete criteria for evaluating architecture options in the upcoming project.
+- The Console works well for initial exploration, whereas the CLI and SDK are built for repeatable automation and require strict credential handling.
+- MFA, least-privilege IAM policies, and short-lived credentials complement each other, so identity security should be configured before provisioning project workloads.
+- AWS Budgets alerts notify when spending crosses a threshold rather than hard-stopping resources, and deleting a sample budget leaves running AWS resources untouched.
+- Clear AWS Support cases include symptoms, scope of impact, and environment context; initial response SLAs are also distinct from full issue resolution time.
 
 ### Next step
 
