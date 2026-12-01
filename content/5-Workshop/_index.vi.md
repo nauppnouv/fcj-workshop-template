@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 5. </b> "
 ---
 
-## Hệ thống quản lý cuộc thi SEAL Hackathon
+# Hệ thống quản lý cuộc thi SEAL Hackathon
 
 #### Thành viên nhóm
 

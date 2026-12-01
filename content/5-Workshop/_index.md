@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 5. </b> "
 ---
 
-## SEAL Hackathon Management System
+# SEAL Hackathon Management System
 
 #### Team Members
 
